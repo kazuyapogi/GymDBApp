@@ -18,7 +18,7 @@ import java.time.temporal.TemporalAdjusters;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Class Session Record management screen. */
+/** Class Session Record management screen. Owner: Matthew Mari Manzano. */
 class SessionPanel extends RecordPanel {
     private static final long serialVersionUID = 1L;
 

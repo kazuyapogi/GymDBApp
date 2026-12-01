@@ -11,7 +11,7 @@ import java.time.format.TextStyle;
 import java.util.List;
 import java.util.Locale;
 
-/** Logic tier for the Class Session record. */
+/** Logic tier for the Class Session record. Owner: Matthew Mari Manzano. */
 public class SessionService {
     private final SessionDAO dao = new SessionDAO();
     private final ClassDAO classDao = new ClassDAO();

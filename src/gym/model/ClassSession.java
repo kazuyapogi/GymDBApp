@@ -2,7 +2,7 @@ package gym.model;
 
 import java.time.LocalDate;
 
-/** One row of the class_session table. */
+/** One row of the class_session table. Owner: Matthew Mari Manzano. */
 public class ClassSession {
     public static final String[] STATUSES = {"Held", "Cancelled"};
 

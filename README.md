@@ -45,9 +45,9 @@ config/db.properties   connection settings
 | Kazuya Niki | MemberPanel, MemberService, MemberDAO | memberActivity |
 | Jan Carlo Avelino | TrainerPanel, TrainerService, TrainerDAO | trainerWorkload |
 | Charlotte Mae Ojeda | ClassPanel, ClassService, ClassDAO | classAttendanceSummary |
-| Matthew Mari Manzano | AttendancePanel, AttendanceService, AttendanceDAO | membershipEngagement |
+| Matthew Mari Manzano | AttendancePanel, AttendanceService, AttendanceDAO, and the Class Session record: SessionPanel, SessionService, SessionDAO | membershipEngagement |
 
-Shared: Main, MainFrame, UI, RecordPanel, ReportsPanel, ReportService, DBConnection, Sql, SessionPanel/Service/DAO, sql/gym_db.sql.
+Shared: Main, MainFrame, UI, RecordPanel, ReportsPanel, ReportService, DBConnection, Sql, sql/gym_db.sql.
 
 ## Rules enforced (from the approved proposal)
 

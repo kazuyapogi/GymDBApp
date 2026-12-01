@@ -8,7 +8,7 @@ import java.time.LocalDate;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Data tier for the class_session table. */
+/** Data tier for the class_session table. Owner: Matthew Mari Manzano. */
 public class SessionDAO {
     private static final String SELECT =
             "SELECT s.session_id, s.class_code, s.session_date, s.status, c.class_name, c.day_of_week, "

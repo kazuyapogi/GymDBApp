@@ -64,7 +64,7 @@ CREATE TABLE gym_class (
 );
 
 -- ---------------------------------------------------------------------
--- Class Session Record
+-- Class Session Record (Matthew Mari Manzano)
 -- No two sessions of the same class on one date (unique key).
 -- ---------------------------------------------------------------------
 CREATE TABLE class_session (
