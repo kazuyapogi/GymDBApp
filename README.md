@@ -18,10 +18,9 @@ It is built with **Java Swing** (GUI), **JDBC** (database access) and **MySQL 8*
 1. **Create the database.** Open MySQL Workbench, connect to your local server, open `sql/gym_db.sql`, and run the whole script (lightning bolt icon).
    It creates `gym_db` with the 5 tables and sample data (12 trainers, 25 members, 13 classes, 130 sessions, 420 attendance records).
    Running it again resets the database to the original sample data.
-2. **Add the JDBC driver.** Download Connector/J from https://dev.mysql.com/downloads/connector/j/ (choose *Platform Independent*), unzip it, and copy `mysql-connector-j-9.x.x.jar` into the `lib` folder.
-3. **Set your password.** Open `config/db.properties` and put your MySQL root password after `db.password=`.
-4. **Build.** Double-click `build.bat`. It compiles everything into the `out` folder.
-5. **Run.** Double-click `run.bat`.
+2. **Set your password.** Open `config/db.properties` and put your MySQL root password after `db.password=`.
+3. **Build.** Double-click `build.bat`. It compiles everything into the `out` folder.
+4. **Run.** Double-click `run.bat`.
 
 On Mac or Linux, use `./build.sh` and `./run.sh` instead.
 
