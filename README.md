@@ -57,5 +57,3 @@ Shared: Main, MainFrame, UI, RecordPanel, ReportsPanel, ReportService, DBConnect
 - A session must fall on the class's day of the week, only one per class per date, and only for Active classes.
 - Attendance can only be recorded for a **Held** session of an **Active** class, on a date within the member's membership period.
 - Reports count only **Held** sessions.
-
-See `DEMO_GUIDE.md` for a step-by-step demo script.
