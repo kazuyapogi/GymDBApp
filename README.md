@@ -11,7 +11,7 @@ It is built with **Java Swing** (GUI), **JDBC** (database access) and **MySQL 8*
 |---|---|
 | JDK 11 or newer | `javac -version` must work in Command Prompt |
 | MySQL Server 8 + MySQL Workbench | Remember the root password you set |
-| MySQL Connector/J | One `.jar` file; see step 2 |
+| MySQL Connector/J | One `.jar` file; see lib folder |
 
 ## Setup (Windows)
 
